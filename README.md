@@ -69,4 +69,11 @@ Khung ảnh dùng tỉ lệ 3:4 và tự cắt ảnh vừa khung. Có thể ch�
 
 Đổi nội dung thiệp mặc định tại `defaultGreeting` trong `card.js`; đổi các lời chúc theo bông hoa tại `WHISPER_NOTES` trong `script.js`. Nội dung được render dưới dạng văn bản thuần.
 
-# flowers-20-10
+---
+
+## Bản quyền & Quyền sở hữu
+
+- **Đơn vị sở hữu & vận hành:** **Công ty HNT (HNT)**
+- **Tác giả / Duy trì:** **[HnguynbeeIT](https://github.com/HnguynbeeIT)**
+
+© 2026 **Công ty HNT (HNT)**. Toàn bộ quyền sở hữu, quyền vận hành và bản quyền đối với kho lưu trữ và dự án này thuộc về **Công ty HNT (HNT)**, được phát triển và duy trì bởi **HnguynbeeIT**.
